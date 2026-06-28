@@ -6,7 +6,7 @@ By the end of this arc you have a working, persistent study bot.
 > Read [`../RULES.md`](../RULES.md) first; every phase assumes those habits.
 
 Each phase follows the same shape: **Goal → Build → Hints → Design focus →
-Where AI helps (and won't) → Learn → Read → Worth recording → Done when → Time.**
+Where AI helps (and won't) → Learn → Read → Worth recording → Done when.**
 
 ---
 
@@ -47,9 +47,6 @@ format.
 
 **Done when:** you DM the bot `/ping`, it replies `pong`, the token isn't in your
 source, and your work is committed and pushed.
-
-**Time:** ~1 week.
-
 ---
 
 ## Phase 2 — It does one real thing
@@ -91,9 +88,6 @@ deploy).
 **Done when:** a real command returns live data from the internet, the API key
 lives outside your code, and a sensible message appears when the external call
 fails.
-
-**Time:** ~1 week.
-
 ---
 
 ## Phase 3 — It has a brain and a memory
@@ -156,9 +150,6 @@ and good practice at reading primary sources. See
 **Done when:** you can add cards, review due cards with buttons, the schedule
 changes based on your ratings, and everything survives a full restart of the app
 and the database.
-
-**Time:** ~2–3 weeks.
-
 ---
 
 ## ◆ Stopping point #1

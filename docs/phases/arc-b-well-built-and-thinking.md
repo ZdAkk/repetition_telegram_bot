@@ -65,9 +65,6 @@ and why — they sometimes conflict, which makes the comparison useful.
 **Done when:** adding a hypothetical new command needs a new class and no edits to
 the dispatcher; swapping the scheduler touches one line of wiring; the bot behaves
 exactly as before.
-
-**Time:** ~1–2 weeks.
-
 ---
 
 ## Phase 5 — It writes your cards for you (AI enters)
@@ -110,9 +107,6 @@ concept of structured outputs. See [RESOURCES.md → AI / LLM](../RESOURCES.md).
 **Done when:** you paste notes, get reasonable draft cards, approve/reject each,
 and approved ones persist — and a malformed model response produces a graceful
 message, not a stack trace.
-
-**Time:** ~1–2 weeks.
-
 ---
 
 ## Phase 6 — It grades you, and it controls its costs
@@ -162,9 +156,6 @@ analysis of the disagreements).
 **Done when:** you answer in free text and get a fair, explained verdict that
 updates the schedule; repeated identical gradings hit the cache (visible in logs
 or cost); and your evaluation write-up exists.
-
-**Time:** ~2 weeks.
-
 ---
 
 ## ◆ Stopping point #2

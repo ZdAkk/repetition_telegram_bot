@@ -1,7 +1,7 @@
 # Arc D — Make it excellent
 
 Goal: depth, some real research, and ambitious extensions. No timeframes here —
-these are months. This arc exists so there's always more to do, not because you
+it's open-ended. This arc exists so there's always more to do, not because you
 have to reach it. Treat it as a menu.
 
 > Each item pays off a seam you built earlier: FSRS slots into the `Scheduler`

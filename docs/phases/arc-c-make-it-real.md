@@ -59,9 +59,6 @@ See [RESOURCES.md → Docker, Linux/sysadmin](../RESOURCES.md).
 **Done when:** you `ssh` to your VPS, the bot is running in containers, it
 survives `docker compose down && up` with its data intact, and you can DM it from
 your phone while your laptop is closed.
-
-**Time:** ~2 weeks.
-
 ---
 
 ## Phase 8 — It's reachable the right way (the networking phase)
@@ -112,9 +109,6 @@ docs; the basics of how TLS/HTTPS works. See
 **Done when:** Telegram delivers updates to your HTTPS webhook on your own domain,
 the certificate is valid (padlock, no warnings), polling is gone, and you can
 explain every hop in your diagram.
-
-**Time:** ~1–2 weeks.
-
 ---
 
 ## Phase 9 — It survives day two (the ops phase)
@@ -160,9 +154,6 @@ mindset rather than the scale. See [RESOURCES.md → Ops & reliability](../RESOU
 **Done when:** the app auto-restarts after a crash, you have backups you've
 restored at least once, `/health` reflects real dependencies, and the status page
 is reachable on your domain.
-
-**Time:** ~1–2 weeks.
-
 ---
 
 ## ◆ Stopping point #3
