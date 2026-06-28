@@ -1,0 +1,44 @@
+# --- Build output ---
+target/
+build/
+out/
+bin/
+*.class
+
+# --- Build tool wrappers/caches (keep the wrapper scripts, ignore caches) ---
+.gradle/
+.mvn/wrapper/maven-wrapper.jar
+
+# --- IDEs ---
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+.eclipse/
+
+# --- Secrets & local config (NEVER commit tokens or API keys) ---
+.env
+.env.*
+*.local
+application-local.properties
+application-local.yml
+application-secret*.properties
+application-secret*.yml
+secrets/
+
+# --- Logs & runtime ---
+*.log
+logs/
+
+# --- Docker / data volumes you might bind-mount ---
+pgdata/
+*.dump
+*.sql.gz
+
+# --- OS noise ---
+.DS_Store
+Thumbs.db
