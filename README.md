@@ -42,8 +42,8 @@ The work is grouped into four **arcs**. You can stop at the end of any arc and
 have something complete. The first arc is small; complexity ramps up only if you
 continue. Arc D is open-ended.
 
-There's no deadline. Time estimates assume roughly 6–10 hours/week; adjust to
-taste.
+There's no deadline — go at whatever pace works for you. Some phases will be
+quick, others slower; both are fine.
 
 ### Order
 
@@ -57,12 +57,12 @@ taste.
 
 ## The map
 
-| Arc | Phases | You ship | Est. (part-time) |
-|-----|--------|----------|------------------|
-| **[A — Make it alive](docs/phases/arc-a-make-it-alive.md)** | 1–3 | A working, persistent study bot on your laptop | ~1 month |
-| **[B — Make it well-built & make it think](docs/phases/arc-b-well-built-and-thinking.md)** | 4–6 | Clean, pattern-based, AI-native architecture | ~1–1.5 months |
-| **[C — Make it real](docs/phases/arc-c-make-it-real.md)** | 7–9 | Deployed, reachable over HTTPS, and operated | ~1.5 months |
-| **[D — Make it excellent](docs/phases/arc-d-make-it-excellent.md)** | 10–12 | FSRS, RAG, multi-tenancy, and depth | months, open-ended |
+| Arc | Phases | You ship |
+|-----|--------|----------|
+| **[A — Make it alive](docs/phases/arc-a-make-it-alive.md)** | 1–3 | A working, persistent study bot on your laptop |
+| **[B — Make it well-built & make it think](docs/phases/arc-b-well-built-and-thinking.md)** | 4–6 | Clean, pattern-based, AI-native architecture |
+| **[C — Make it real](docs/phases/arc-c-make-it-real.md)** | 7–9 | Deployed, reachable over HTTPS, and operated |
+| **[D — Make it excellent](docs/phases/arc-d-make-it-excellent.md)** | 10–12 | FSRS, RAG, multi-tenancy, and depth |
 
 There are three natural stopping points (end of Arc A, B, C). Each leaves you
 with something complete and demonstrable.
